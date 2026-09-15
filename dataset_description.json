@@ -1,12 +1,18 @@
 {
-  "Name": "KCAT",
-  "License": "CC0",
-  "Authors": [""],
-  "ReferencesAndLinks": [""],
-  "BIDSVersion": "1.8.0",
-  "HEDVersion": "8.1.0",
-  "GeneratedBy":[ {
-    "Name": "bids-matlab-tools",
-    "Version": "8.0"
-  }]
+    "Name": "KILOPIC: ERP megastudies",
+    "License": "CC0",
+    "Authors": [
+        ""
+    ],
+    "ReferencesAndLinks": [
+        ""
+    ],
+    "BIDSVersion": "1.8.0",
+    "HEDVersion": "8.1.0",
+    "GeneratedBy": [
+        {
+            "Name": "bids-matlab-tools",
+            "Version": "8.0"
+        }
+    ]
 }
