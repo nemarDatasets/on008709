@@ -2,11 +2,25 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "KILOPIC: ERP megastudies",
+  "description": "KILOPIC: ERP megastudies is an EEG dataset of event-related potential (ERP) recordings organized in BIDS format. It is mirrored on NEMAR from OpenNeuro (ds008709; DOI 10.18112/openneuro.ds008709.v1.0.0) and released under a CC0 license. The data are provided as EEGLAB .set/.fdt files with BIDS sidecar metadata (JSON, TSV).",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
     "": {}
   },
+  "keywords": [
+    {
+      "term": "Electroencephalography (EEG)",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Event-Related Potentials",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "ERP megastudy"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008709.v1.0.0",
@@ -24,10 +38,10 @@
       "relation_type": "IsDescribedBy"
     }
   ],
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "104 MB (3 files)"
   ],
@@ -39,17 +53,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "KILOPIC: ERP megastudies is an EEG dataset of event-related potential (ERP) recordings, formatted according to BIDS and mirrored on NEMAR from OpenNeuro (ds008709). The README gives no further detail on participants, tasks, or acquisition.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "event-related potentials"
-    },
-    {
-      "term": "ERP megastudy"
-    }
-  ],
-  "source_hash": "2ea080fddfe5ab4c65b746ec079091c5122cd42d922ea201d4fb25a0f1492474"
+  "source_hash": "551ef080a6088162b7c5be16d07b1419d118c04ff49d8f51244cb5819ee22a11"
 }
