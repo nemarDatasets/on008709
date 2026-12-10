@@ -1,27 +1,60 @@
 {
   "version": "2.0",
-  "dataset_id": "on008709",
-  "source": "openneuro",
-  "source_id": "ds008709",
+  "pipeline_stage": "enriched",
   "title": "KILOPIC: ERP megastudies",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "": {}
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008709.v1.0.0",
       "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on008709",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on008709",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.8.0",
-  "recording_modality": [
+  "modalities": [
     "eeg"
   ],
-  "datatypes": [
-    "eeg"
-  ]
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "36 B (1 files)"
+  ],
+  "formats": [
+    ".fdt",
+    ".json",
+    ".md",
+    ".set",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "KILOPIC: ERP megastudies is an EEG dataset of event-related potential (ERP) recordings, formatted according to BIDS with HED annotations. It is mirrored on NEMAR from OpenNeuro (ds008709). The available documentation is minimal, so details of the experimental paradigm and participants are not described.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Evoked Potentials",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "ERP megastudy"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH"
+    }
+  ],
+  "source_hash": "2ea080fddfe5ab4c65b746ec079091c5122cd42d922ea201d4fb25a0f1492474"
 }
